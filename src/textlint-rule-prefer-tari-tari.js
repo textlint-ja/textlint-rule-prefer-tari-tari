@@ -1,8 +1,8 @@
 // MIT © 2017 azu
 "use strict";
 import { tokenize } from "kuromojin";
+import { StringSource } from "textlint-util-to-string";
 
-const StringSource = require("textlint-util-to-string");
 // definition
 const 動詞 = (token) => token.pos === "動詞" && (token.pos_detail_1 === "自立" || token.pos_detail_1 === "非自立");
 const たり = (token) => token.pos === "助詞" && (token.surface_form === "だり" || token.surface_form === "たり");
